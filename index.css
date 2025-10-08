@@ -1,0 +1,31 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  font-size: 20px
+}
+
+h2 {
+  padding-right: 10px
+}
+
+ul {
+  list-style-type: none;
+  border-left: 1px solid black;
+
+}
+
+button {
+  width: 30px;
+  
+}
+
+li {
+  border-bottom: 1px solid gray;
+  margin-bottom: 15px;
+}
+
+.filled {
+  color: red; 
+}
